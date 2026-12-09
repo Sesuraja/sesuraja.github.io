@@ -39,10 +39,11 @@ $(document).ready(function () {
 
 });
 
+const portfolioTitle = document.title;
 document.addEventListener('visibilitychange',
     function () {
         if (document.visibilityState === "visible") {
-            document.title = "Portfolio | Sesu Raja";
+            document.title = portfolioTitle;
             $("#favicon").attr("href", "assets/images/favicon.png");
         }
         else {
