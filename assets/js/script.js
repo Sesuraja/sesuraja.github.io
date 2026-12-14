@@ -39,20 +39,6 @@ $(document).ready(function () {
 
 });
 
-const portfolioTitle = document.title;
-document.addEventListener('visibilitychange',
-    function () {
-        if (document.visibilityState === "visible") {
-            document.title = portfolioTitle;
-            $("#favicon").attr("href", "assets/images/favicon.png");
-        }
-        else {
-            document.title = "Come Back To Portfolio";
-            $("#favicon").attr("href", "assets/images/favicon.png");
-        }
-    });
-
-
 // <!-- typed js effect starts -->
 var typed = new Typed(".typing-text", {
     strings: ["software engineer","full stack developer", "frontend development", "backend development", "web designing", "web development"],

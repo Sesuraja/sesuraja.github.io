@@ -4,7 +4,6 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="monetag" content="c34bf1f2db53d73dd33fd058fd86a8ce">
     <meta name="google-adsense-account" content="ca-pub-6053735747518688">
     <meta name="description" content="Sesu Raja is a software engineer and full-stack developer. Explore his RFID inventory reconciliation, workforce tracking, and BLE monitoring projects.">
     <!-- Custom CSS -->
@@ -25,10 +24,32 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Sesu Raja",
-        "alternateName": "Sesuraja",
-        "url": "https://sesuraja.github.io/"
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://sesuraja.github.io/#website",
+                "name": "Sesu Raja",
+                "alternateName": "Sesuraja",
+                "url": "https://sesuraja.github.io/"
+            },
+            {
+                "@type": "ProfilePage",
+                "url": "https://sesuraja.github.io/",
+                "isPartOf": { "@id": "https://sesuraja.github.io/#website" },
+                "mainEntity": {
+                    "@type": "Person",
+                    "@id": "https://sesuraja.github.io/#sesu-raja",
+                    "name": "Sesu Raja",
+                    "alternateName": "Sesuraja",
+                    "jobTitle": "Software Engineer",
+                    "image": "https://sesuraja.github.io/assets/images/profile2.jpg",
+                    "sameAs": [
+                        "https://github.com/sesuraja",
+                        "https://www.linkedin.com/in/sesuraja"
+                    ]
+                }
+            }
+        ]
     }
     </script>
     <script type="text/javascript">
@@ -117,7 +138,7 @@
         <img draggable="false" class="tilt" src="/assets/images/profile2.jpg" alt="Portrait of Sesu Raja">
     </div>
     <div class="content">
-        <h3>I'm Sesuraja</h3>
+        <h3>Sesu Raja (Sesuraja)</h3>
         <span class="tag">Full Stack Developer</span>
         
         <p> Highly skilled and results-driven Software Engineer and Full Stack Developer with a proven track record of 
@@ -340,7 +361,7 @@ deployment. </p>
 </div>
 
 <div class="viewall">
-  <a href="/projects/" class="btn"><span>View All</span>
+  <a href="/projects/" class="btn"><span>View All Projects</span>
     <i class="fas fa-arrow-right"></i>
 </a>
 </div>
