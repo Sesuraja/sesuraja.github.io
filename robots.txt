@@ -1,7 +1,5 @@
 User-agent: *
 Disallow:
 
-User-agent: Googlebot-Image
-Disallow: /sesuraja/assets/images/profile2.jpg$
 
 Sitemap: https://sesuraja.github.io/sitemap.xml
